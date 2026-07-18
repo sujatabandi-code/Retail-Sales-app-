@@ -1,0 +1,8 @@
+{
+  "name": "Retail Sales Intelligence",
+  "description": "Analyze retail sales performance, store data, and key business metrics through interactive dashboards with uploaded Sales and Store datasets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
